@@ -1,1 +1,1 @@
-# HostelSewa
+# HostelGo
